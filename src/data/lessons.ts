@@ -1,0 +1,87 @@
+import type { Lesson, LessonStep } from '@/types/domain';
+
+export const lessonSteps: LessonStep[] = [
+  {
+    id: 'a',
+    order: 1,
+    title: 'A for Apple',
+    description: 'Learn the sound of A and objects that start with A',
+    duration: '2 min',
+    cta: 'Replay',
+    status: 'done',
+    backgroundColor: '#E8E2CE',
+  },
+  {
+    id: 'b',
+    order: 2,
+    title: 'B for Ball',
+    description: 'Recognize the letter B and its phonetic sound',
+    duration: '3 min',
+    cta: 'Continue',
+    status: 'current',
+    backgroundColor: '#F1D8DA',
+  },
+  {
+    id: 'd',
+    order: 3,
+    title: 'D for Dog',
+    description: 'Hear and repeat the D sound',
+    duration: '5 min',
+    cta: 'Start Lesson',
+    status: 'upcoming',
+    backgroundColor: '#D4E5F3',
+  },
+  {
+    id: 'c',
+    order: 4,
+    title: 'C for Cat',
+    description: 'Learn the “C” sound with fun animations',
+    duration: '10 min',
+    cta: 'Start Lesson',
+    status: 'upcoming',
+    backgroundColor: '#DCCAF0',
+  },
+  {
+    id: 'e',
+    order: 5,
+    title: 'E for Elephant',
+    description: 'Meet the letter E with a playful story',
+    duration: '10 min',
+    cta: 'Start Lesson',
+    status: 'disabled',
+    backgroundColor: '#F7F5F2',
+  },
+];
+
+export const lessons: Lesson[] = [
+  {
+    id: 'sounds-objects',
+    title: 'Learn colors with objects',
+    subtitle: 'Practice naming colors from friendly everyday objects.',
+    categoryId: 'colors',
+    lessons: 12,
+    minutes: 12,
+    progress: 0.68,
+    bgColor: 'lavender',
+    level: 'Easy',
+    illustration: 'idea',
+    steps: lessonSteps.map((step, index) => ({
+      ...step,
+    })),
+  },
+  {
+    id: 'fun-sounds',
+    title: 'Learn ABC with fun sounds',
+    subtitle: 'Hear each letter, repeat the sound, then trace it.',
+    categoryId: 'letters',
+    lessons: 0,
+    minutes: 0,
+    progress: 0.42,
+    bgColor: 'blue',
+    level: 'Easy',
+    illustration: 'robot',
+    steps: lessonSteps.map((step, index) => ({
+      ...step,
+    })),
+  },
+];
