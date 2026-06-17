@@ -2,6 +2,10 @@
 
 A production-ready React Native + Expo application from the provided `Assignment - React Native.fig` file. The app recreates the pastel education UI shown in the Figma.
 
+## Screen recording
+
+https://github.com/user-attachments/assets/ccea7972-299b-4a3e-a822-b2413d8de8b8
+
 ## Stack
 
 - Expo SDK 54
